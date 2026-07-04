@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# CUDA build artifacts
+*.o
+*.d
+
+# outputs
+*.png
+*.ply
+*.pt
+output/
+
+# env
+.env
+venv/
+.venv/
